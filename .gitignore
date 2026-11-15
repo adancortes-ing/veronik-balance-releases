@@ -1,0 +1,19 @@
+# -----------------------------------------------------------------------------
+# Repositorio público de descargas — Veronik Balance
+# -----------------------------------------------------------------------------
+# Este repositorio solo aloja documentación pública y las notas de cada versión.
+# Los instaladores NO se versionan: se adjuntan como archivos de cada Release.
+*.msi
+*.msix
+*.msixbundle
+*.exe
+*.zip
+*.7z
+*.nupkg
+SHA256SUMS.txt
+
+# Sistema operativo y editores
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

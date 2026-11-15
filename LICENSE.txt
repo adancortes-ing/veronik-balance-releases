@@ -1,0 +1,68 @@
+LICENCIA DE USO — VERONIK BALANCE
+Copyright (c) 2026 Adán Cortés · Corlogic. Todos los derechos reservados.
+================================================================================
+
+1. ALCANCE DE LA LICENCIA
+
+Veronik Balance (en adelante, "el Software") se distribuye únicamente en formato
+de instalador compilado. Este repositorio público funciona como canal oficial de
+descarga y de avisos de versión; no contiene ni otorga acceso al código fuente.
+
+Se concede a Veronik Diseños una licencia personal, gratuita, no exclusiva,
+no transferible y revocable para instalar y usar el Software en sus propios
+equipos, con el fin de administrar la operación de su negocio.
+
+
+2. RESTRICCIONES
+
+Sin autorización previa y por escrito del titular de los derechos:
+
+  a) no se permite copiar, modificar, traducir, adaptar ni crear obras derivadas
+     del Software;
+  b) no se permite desensamblar, descompilar ni aplicar ingeniería inversa sobre
+     el Software, salvo en la medida en que la ley aplicable lo permita de forma
+     imperativa;
+  c) no se permite redistribuir, sublicenciar, alquilar, vender ni publicar el
+     Software ni sus instaladores en otros sitios, repositorios, tiendas o
+     canales de descarga;
+  d) no se permite retirar ni alterar los avisos de autoría, marca o versión.
+
+Las copias de respaldo de la base de datos generadas por el propio Software son
+del usuario y pueden guardarse, moverse o restaurarse libremente.
+
+
+3. DATOS DEL USUARIO
+
+El Software funciona de forma local y sin conexión a internet. No recopila, no
+transmite ni almacena información en servidores del autor. La responsabilidad de
+conservar respaldos de la base de datos recae en el usuario; el Software ofrece
+respaldo automático diario y exportación manual como apoyo, sin garantizar la
+recuperación de información perdida por fallas del equipo, del sistema operativo
+o por manipulación de los archivos.
+
+
+4. GARANTÍA Y RESPONSABILIDAD
+
+El Software se entrega "tal cual" ("as is"), sin garantías de ningún tipo,
+expresas o implícitas, incluyendo, sin limitarse a, garantías de comerciabilidad,
+adecuación a un propósito particular o ausencia de errores.
+
+En la máxima medida permitida por la ley, el titular de los derechos no será
+responsable por daños directos, indirectos, incidentales o consecuentes
+derivados del uso o de la imposibilidad de uso del Software, incluyendo pérdida
+de datos, lucro cesante o interrupción de la operación.
+
+
+5. VIGENCIA Y TERMINACIÓN
+
+Esta licencia es vigente mientras el usuario cumpla sus términos. Se extingue
+automáticamente si se incumple cualquiera de las restricciones de la sección 2.
+Al terminar, el usuario debe desinstalar el Software y destruir las copias que
+tenga en su poder.
+
+
+6. LEY APLICABLE
+
+Esta licencia se rige por las leyes de los Estados Unidos Mexicanos. Cualquier
+controversia se someterá a los tribunales competentes del domicilio del titular
+de los derechos.

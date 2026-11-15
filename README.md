@@ -1,0 +1,88 @@
+# 💎 Veronik Balance
+
+> **Versión actual:** `1.0.0` · **Última actualización:** 15 de noviembre de 2026
+
+![Versión](https://img.shields.io/badge/versi%C3%B3n-1.0.0-714553?style=flat-square)
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-3C4444?style=flat-square)
+![Offline](https://img.shields.io/badge/offline-100%25-5C7A6B?style=flat-square)
+
+**[⬇️ Descargar la última versión](https://github.com/adancortes-ing/veronik-balance-releases/releases/latest)**
+
+---
+
+## 🌸 ¿Qué es Veronik Balance?
+
+**Veronik Balance** es una aplicación de escritorio local diseñada especialmente para **Veronik Diseños**, un emprendimiento de bisutería hecha a mano y reventa de artículos.
+
+El objetivo principal es resolver el problema común de mezclar el dinero personal con el del negocio:
+
+* 🎯 **Ganancia real:** te muestra cuánto ganó el negocio en verdad, sin fórmulas contables complicadas.
+* 📦 **Compra de materiales:** registra las compras de insumos para cotizar tus piezas y descontar el gasto una sola vez.
+* 💵 **Caja del negocio separada:** mantiene el efectivo operativo protegido de los gastos o retiros personales.
+* 🤝 **Bitácora de préstamos:** lleva el control claro de préstamos a conocidos sin revolver ese dinero con las ventas del negocio.
+* 📴 **100% offline:** funciona totalmente sin internet, guardando todo en tu computadora con respaldos seguros.
+
+---
+
+## 🌟 Características principales
+
+* 💰 **Control financiero sin complicaciones:** calcula tu beneficio real descontando automáticamente gastos y compras de material.
+* 🧮 **Cotizador inteligente de piezas:** calcula el precio justo de tus accesorios según los materiales que usas y el costo de tu mano de obra.
+* 🛍️ **Punto de venta rápido y flexible:** registra ventas de varios artículos en un solo ticket, incluyendo ventas improvisadas de artículos no catalogados.
+* 🔄 **Existencias flexibles:** el sistema calcula las piezas disponibles y te avisa cuándo conviene refabricar, sin bloquear nunca una venta por falta de stock.
+* 📝 **Préstamos personales al día:** lleva el registro de quién te debe, los abonos recibidos y el total adeudado por persona.
+* 📊 **Reportes en PDF:** genera e imprime tu balance general, estado de caja y productos más rentables en cualquier momento.
+
+---
+
+## 🧩 Módulos del sistema
+
+| Módulo | Nombre | ¿Qué puedes hacer aquí? |
+| :--- | :--- | :--- |
+| **M1** | 💵 **Caja y Finanzas** | Registrar saldo inicial, entradas de dinero, retiros personales, gastos del negocio, compras de material y consultar la ganancia real del mes o periodo. |
+| **M2** | 💎 **Catálogo y Cotizador** | Guardar tus insumos, registrar productos (hechos a mano, reventa o personalizados) y usar la calculadora de precios para no regalar tu trabajo. |
+| **M3** | 🛒 **Ventas y Existencias** | Realizar cobros rápidos, vender artículos libres, registrar salidas (regalos, muestras, mermas) y ver avisos de piezas por refabricar. |
+| **M4** | 🤝 **Préstamos Personales** | Administrar la lista de deudores, anotar préstamos y abonos recibidos, sin afectar las cuentas del negocio. |
+
+---
+
+## 🚀 Instalación
+
+1. Entra a la sección **[Releases](https://github.com/adancortes-ing/veronik-balance-releases/releases)** y descarga el instalador más reciente.
+2. Ejecuta el archivo `VeronikBalance-1.0.0-win-x64.msi`.
+3. Sigue el asistente de instalación (no necesitas permisos de administrador).
+4. Abre **Veronik Balance** y define el saldo inicial de tu caja para empezar a registrar movimientos.
+
+**Requisitos:** Windows 10 u 11 de 64 bits. No necesitas internet ni instalar nada más.
+
+> 💡 Al actualizar, la aplicación conserva tus datos; aun así, el sistema crea un respaldo automático antes de cada migración.
+
+---
+
+## 🔐 Tus datos son tuyos
+
+* **Sin cuentas ni contraseñas:** un solo usuario, sin registro en línea.
+* **Todo en tu computadora:** la información vive en un único archivo local.
+* **Respaldo automático diario:** al abrir y cerrar la aplicación, conservando las últimas 7 copias.
+* **Copia manual cuando quieras:** exporta tu base de datos a una USB o carpeta.
+* **Sin nube:** no se envía información a ningún servidor.
+
+---
+
+## 📋 Historial de versiones
+
+Consulta el **[CHANGELOG](CHANGELOG.md)** para ver las novedades de cada versión, o la sección de **[Releases](https://github.com/adancortes-ing/veronik-balance-releases/releases)** para descargar versiones anteriores.
+
+---
+
+## 💬 Soporte
+
+Si encuentras un problema o tienes una sugerencia, abre un **[reporte en Issues](https://github.com/adancortes-ing/veronik-balance-releases/issues)** indicando la versión que usas y los pasos para reproducirlo. Adjuntar una captura de pantalla ayuda mucho.
+
+---
+
+## 📄 Licencia
+
+Este software es de uso libre y gratuito para **Veronik Diseños**, pero su código y su distribución están reservados. Todos los derechos reservados. Consulta **[LICENSE.txt](LICENSE.txt)** para las condiciones completas.
+
+Desarrollado por **Adán Cortés · Corlogic**.
