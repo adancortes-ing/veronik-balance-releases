@@ -46,6 +46,20 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 
 ---
 
+## 📸 Capturas
+
+| Panel de inicio | Caja y finanzas |
+| :---: | :---: |
+| ![Panel de inicio con saldo, ventas del periodo y ganancia](screenshots/01-panel-inicio.png) | ![Caja y finanzas con historial de movimientos y gastos](screenshots/02-caja-finanzas.png) |
+| **Catálogo y cotizador** | **Ventas** |
+| ![Cotizador con líneas de insumos y precio calculado](screenshots/03-catalogo-cotizador.png) | ![Venta con un ticket de varios artículos](screenshots/04-ventas.png) |
+| **Préstamos** | **Reportes** |
+| ![Bitácora de préstamos con deudores y saldo adeudado](screenshots/05-prestamos.png) | ![Reporte de balance en la vista previa](screenshots/06-reportes.png) |
+
+> Las capturas usan datos de ejemplo y no muestran información real de nadie.
+
+---
+
 ## 🚀 Instalación
 
 1. Entra a la sección **[Releases](https://github.com/adancortes-ing/veronik-balance-releases/releases)** y descarga el instalador más reciente.
@@ -55,6 +69,8 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 
 **Requisitos:** Windows 10 u 11 de 64 bits. No necesitas internet ni instalar nada más.
 
+> ⚠️ **Aviso de Windows SmartScreen:** el instalador no está firmado con un certificado de código, así que Windows puede mostrar la advertencia "Windows protegió tu PC". Elige **Más información → Ejecutar de todas formas** solo si descargaste el archivo desde esta página oficial; puedes comprobar su integridad con el archivo `SHA256SUMS.txt` de la versión.
+
 > 💡 Al actualizar, la aplicación conserva tus datos; aun así, el sistema crea un respaldo automático antes de cada migración.
 
 ---
@@ -63,7 +79,7 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 
 * **Sin cuentas ni contraseñas:** un solo usuario, sin registro en línea.
 * **Todo en tu computadora:** la información vive en un único archivo local.
-* **Respaldo automático diario:** al abrir y cerrar la aplicación, conservando las últimas 7 copias.
+* **Respaldo automático:** copia diaria al abrir y cerrar (se conservan las últimas 7), más 4 semanales y 6 mensuales, sin duplicar si la base no cambió.
 * **Copia manual cuando quieras:** exporta tu base de datos a una USB o carpeta.
 * **Sin nube:** no se envía información a ningún servidor.
 

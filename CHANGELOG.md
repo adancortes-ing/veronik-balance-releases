@@ -38,8 +38,9 @@ a punta, reportes en PDF, respaldos automáticos e instalador para Windows.
 - **Reportes en PDF:** balance general, estado de caja y rentabilidad por producto.
 - **Anulación global:** movimientos, gastos, compras y ventas se anulan sin
   borrarse, revirtiendo su efecto en saldo, beneficio, stock y alertas.
-- **Respaldos:** copia automática diaria (últimas 7) y exportación manual a USB o
-  carpeta, con restauración guiada y confirmación explícita.
+- **Respaldos:** copia automática diaria (últimas 7), más copias semanales (4) y
+  mensuales (6), y exportación manual a USB o carpeta, con restauración guiada y
+  confirmación explícita.
 - **Instalador para Windows 10 y 11** de 64 bits, por usuario y sin dependencias
   externas.
 - **Ficha Acerca de** con versión, desarrollador y marca.

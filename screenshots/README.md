@@ -2,12 +2,14 @@
 
 Esta carpeta guarda las capturas usadas en el `README.md` del repositorio público.
 
-## Pendientes
+## Incorporadas
 
-Aún no se han incorporado capturas a la publicación. Al colocarlas aquí con el
-nombre exacto de la tabla, basta con añadir la sección **📸 Capturas** al README.
+Las 6 capturas ya están incorporadas al `README.md` del repositorio (sección
+**📸 Capturas**), en el orden de la tabla. Si se reemplaza alguna imagen, conserva
+el nombre exacto del archivo para que el README siga mostrándola. Las capturas
+usan datos de ejemplo y no contienen nombres, teléfonos ni montos reales.
 
-| Archivo | Pantalla a capturar |
+| Archivo | Pantalla |
 | :--- | :--- |
 | `01-panel-inicio.png` | Panel de inicio con saldo, ventas del periodo, ganancia y meta activa. |
 | `02-caja-finanzas.png` | Módulo Caja y Finanzas con el historial de movimientos y gastos. |
