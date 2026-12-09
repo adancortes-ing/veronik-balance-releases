@@ -1,10 +1,10 @@
 # 💎 Veronik Balance
 
-> **Versión actual:** `1.0.0` · **Última actualización:** 15 de noviembre de 2026
+> **Versión actual:** `1.1.0` · **Última actualización:** 9 de diciembre de 2026
 
-![Versión](https://img.shields.io/badge/versi%C3%B3n-1.0.0-714553?style=flat-square)
+![Versión](https://img.shields.io/badge/versi%C3%B3n-1.1.0-714553?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-3C4444?style=flat-square)
-![Offline](https://img.shields.io/badge/offline-100%25-5C7A6B?style=flat-square)
+![Servidor](https://img.shields.io/badge/PostgreSQL-red%20local-5C7A6B?style=flat-square)
 
 **[⬇️ Descargar la última versión](https://github.com/adancortes-ing/veronik-balance-releases/releases/latest)**
 
@@ -20,7 +20,7 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 * 📦 **Compra de materiales:** registra las compras de insumos para cotizar tus piezas y descontar el gasto una sola vez.
 * 💵 **Caja del negocio separada:** mantiene el efectivo operativo protegido de los gastos o retiros personales.
 * 🤝 **Bitácora de préstamos:** lleva el control claro de préstamos a conocidos sin revolver ese dinero con las ventas del negocio.
-* 📴 **100% offline:** funciona totalmente sin internet, guardando todo en tu computadora con respaldos seguros.
+* 🏠 **En tu red local:** guarda todo en el motor PostgreSQL de tu red (o del propio equipo), con respaldos automáticos en el servidor.
 
 ---
 
@@ -31,7 +31,9 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 * 🛍️ **Punto de venta rápido y flexible:** registra ventas de varios artículos en un solo ticket, incluyendo ventas improvisadas de artículos no catalogados.
 * 🔄 **Existencias flexibles:** el sistema calcula las piezas disponibles y te avisa cuándo conviene refabricar, sin bloquear nunca una venta por falta de stock.
 * 📝 **Préstamos personales al día:** lleva el registro de quién te debe, los abonos recibidos y el total adeudado por persona.
-* 📊 **Reportes en PDF:** genera e imprime tu balance general, estado de caja y productos más rentables en cualquier momento.
+* 📊 **Reportes en PDF:** Genera e imprime tu balance general, estado de caja y productos más rentables en cualquier momento.
+* 🧭 **Panel que responde lo importante:** cuánto hay en caja, cuánto puedes retirar sin descapitalizar el negocio, cómo van las ventas del mes y qué pide atención hoy.
+* 🗄️ **Respaldos en el servidor:** copias diarias, semanales y mensuales guardadas en la carpeta compartida, con restauración guiada.
 
 ---
 
@@ -63,11 +65,12 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 ## 🚀 Instalación
 
 1. Entra a la sección **[Releases](https://github.com/adancortes-ing/veronik-balance-releases/releases)** y descarga el instalador más reciente.
-2. Ejecuta el archivo `VeronikBalance-1.0.0-win-x64.msi`.
+2. Ejecuta el archivo `VeronikBalance-1.1.0-win-x64.msi`.
 3. Sigue el asistente de instalación (no necesitas permisos de administrador).
-4. Abre **Veronik Balance** y define el saldo inicial de tu caja para empezar a registrar movimientos.
+4. Al abrirla por primera vez, escribe en **Configuración → Servidor** los datos de tu base PostgreSQL y la ruta de la carpeta de respaldos con su usuario y contraseña.
+5. Si vienes de la versión 1.0.0, importa tu archivo anterior antes de empezar a capturar.
 
-**Requisitos:** Windows 10 u 11 de 64 bits. No necesitas internet ni instalar nada más.
+**Requisitos:** Windows 10 u 11 de 64 bits y un servidor **PostgreSQL 17** accesible en la red local (puede ser el mismo equipo). No necesitas internet.
 
 > ⚠️ **Aviso de Windows SmartScreen:** el instalador no está firmado con un certificado de código, así que Windows puede mostrar la advertencia "Windows protegió tu PC". Elige **Más información → Ejecutar de todas formas** solo si descargaste el archivo desde esta página oficial; puedes comprobar su integridad con el archivo `SHA256SUMS.txt` de la versión.
 
@@ -78,10 +81,10 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 ## 🔐 Tus datos son tuyos
 
 * **Sin cuentas ni contraseñas:** un solo usuario, sin registro en línea.
-* **Todo en tu computadora:** la información vive en un único archivo local.
-* **Respaldo automático:** copia diaria al abrir y cerrar (se conservan las últimas 7), más 4 semanales y 6 mensuales, sin duplicar si la base no cambió.
+* **En tu servidor:** la información vive en la base PostgreSQL de tu red local.
+* **Respaldo automático en el servidor:** copia diaria al abrir y cerrar (se conservan las últimas 7), más 4 semanales y 6 mensuales, sin duplicar si la base no cambió.
 * **Copia manual cuando quieras:** exporta tu base de datos a una USB o carpeta.
-* **Sin nube:** no se envía información a ningún servidor.
+* **Sin nube:** no se envía información a internet ni a servicios de terceros.
 
 ---
 

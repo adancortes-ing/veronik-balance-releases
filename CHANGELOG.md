@@ -9,6 +9,53 @@ y el versionado [SemVer](https://semver.org/lang/es/).
 
 ---
 
+## [1.1.0] — 09/12/2026
+
+La aplicación deja de guardar en un archivo local y pasa a trabajar contra una base
+**PostgreSQL** en la red local, con respaldos automáticos en el servidor. Trae además
+un panel rediseñado y una pantalla de carga que muestra la conexión real.
+
+### Agregado
+
+- **Persistencia central en PostgreSQL:** una sola base en el servidor de la red, con
+  la conexión configurable desde la aplicación (host, puerto, base, usuario y
+  contraseña cifrada). La migración del esquema se aplica al abrir, con copia previa.
+- **Panel rediseñado** en cuatro filas: caja con lo retirable y la reserva, ventas de
+  los últimos 14 días, últimos movimientos, gastos por categoría, productos que más
+  dejan, stock bajo, capital dormido y dinero personal por cobrar.
+- **Reserva de caja configurable** (0–90 %): el panel calcula cuánto puedes retirar sin
+  descapitalizar el negocio.
+- **Pantalla de carga** con conexión real en segundo plano y barra de progreso.
+- **Modo sin conexión:** si el servidor no responde, la aplicación ofrece reintentar,
+  abrir en solo lectura o salir, en lugar de mostrar un panel vacío.
+- **Credenciales de la carpeta compartida:** la aplicación abre la sesión Samba con su
+  propio usuario y contraseña (cifrados en el equipo), sin depender de que el
+  explorador de Windows haya entrado antes a la carpeta.
+- **Importador de datos de la 1.0.0** (`VeronikBalance.DbImport`) para llevar el archivo
+  SQLite existente a la nueva base, con verificación de huellas por tabla.
+
+### Cambiado
+
+- El guardado de la configuración del servidor ya no depende de que la prueba de
+  conexión tenga éxito: se escribe siempre y se avisa si el servidor no respondió.
+- La ficha **Servidor** tiene un solo botón **Guardar configuración** al pie: escribe la
+  conexión y la carpeta de respaldos con sus credenciales.
+- La barra de estado muestra el último respaldo del servidor.
+- El instalador ya no requiere permisos de administrador y la aplicación necesita un
+  servidor PostgreSQL accesible en la red local.
+
+### Corregido
+
+- **Cierre inesperado al volver al panel** después de visitar otro módulo.
+- **El menú lateral no marcaba** la sección activa al navegar desde una tarjeta del panel.
+- **El campo de la meta mensual no mostraba el número** escrito.
+- **Icono en la barra de tareas** ausente o tardío: identidad propia del proceso, splash
+  fuera de la barra y el icono del ejecutable aplicado a la ventana.
+- Anchos de cantidad y costo en los formularios de gasto, inventario y producto; el
+  control de cantidad ya no corta los dígitos ni salta el cursor al inicio.
+
+---
+
 ## [1.0.0] — 15/11/2026
 
 Primera versión estable. Incluye los cuatro módulos del sistema operando de punta
