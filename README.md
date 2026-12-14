@@ -1,8 +1,8 @@
 # 💎 Veronik Balance
 
-> **Versión actual:** `1.1.0` · **Última actualización:** 9 de diciembre de 2026
+> **Versión actual:** `1.2.0` · **Última actualización:** 14 de diciembre de 2026
 
-![Versión](https://img.shields.io/badge/versi%C3%B3n-1.1.0-714553?style=flat-square)
+![Versión](https://img.shields.io/badge/versi%C3%B3n-1.2.0-714553?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-3C4444?style=flat-square)
 ![Servidor](https://img.shields.io/badge/PostgreSQL-red%20local-5C7A6B?style=flat-square)
 
@@ -34,6 +34,7 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 * 📊 **Reportes en PDF:** Genera e imprime tu balance general, estado de caja y productos más rentables en cualquier momento.
 * 🧭 **Panel que responde lo importante:** cuánto hay en caja, cuánto puedes retirar sin descapitalizar el negocio, cómo van las ventas del mes y qué pide atención hoy.
 * 🗄️ **Respaldos en el servidor:** copias diarias, semanales y mensuales guardadas en la carpeta compartida, con restauración guiada.
+* 🌗 **A tu gusto:** tema claro, oscuro o automático, y formularios en paneles laterales que no tapan tu trabajo.
 
 ---
 
@@ -41,7 +42,7 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 
 | Módulo | Nombre | ¿Qué puedes hacer aquí? |
 | :--- | :--- | :--- |
-| **M1** | 💵 **Caja y Finanzas** | Registrar saldo inicial, entradas de dinero, retiros personales, gastos del negocio, compras de material y consultar la ganancia real del mes o periodo. |
+| **M1** | 💵 **Caja y Movimientos** | Registrar saldo inicial, entradas de dinero, retiros personales, gastos del negocio, compras de material y consultar la ganancia real del mes o periodo. |
 | **M2** | 💎 **Catálogo y Cotizador** | Guardar tus insumos, registrar productos (hechos a mano, reventa o personalizados) y usar la calculadora de precios para no regalar tu trabajo. |
 | **M3** | 🛒 **Ventas y Existencias** | Realizar cobros rápidos, vender artículos libres, registrar salidas (regalos, muestras, mermas) y ver avisos de piezas por refabricar. |
 | **M4** | 🤝 **Préstamos Personales** | Administrar la lista de deudores, anotar préstamos y abonos recibidos, sin afectar las cuentas del negocio. |
@@ -50,9 +51,9 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 
 ## 📸 Capturas
 
-| Panel de inicio | Caja y finanzas |
+| Caja y movimientos |
 | :---: | :---: |
-| ![Panel de inicio con saldo, ventas del periodo y ganancia](screenshots/01-panel-inicio.png) | ![Caja y finanzas con historial de movimientos y gastos](screenshots/02-caja-finanzas.png) |
+| ![Panel de inicio con saldo, ventas del periodo y ganancia](screenshots/01-panel-inicio.png) | ![Movimientos con historial de caja, gastos y filtros](screenshots/02-caja-finanzas.png) |
 | **Catálogo y cotizador** | **Ventas** |
 | ![Cotizador con líneas de insumos y precio calculado](screenshots/03-catalogo-cotizador.png) | ![Venta con un ticket de varios artículos](screenshots/04-ventas.png) |
 | **Préstamos** | **Reportes** |
@@ -65,7 +66,7 @@ El objetivo principal es resolver el problema común de mezclar el dinero person
 ## 🚀 Instalación
 
 1. Entra a la sección **[Releases](https://github.com/adancortes-ing/veronik-balance-releases/releases)** y descarga el instalador más reciente.
-2. Ejecuta el archivo `VeronikBalance-1.1.0-win-x64.msi`.
+2. Ejecuta el archivo `VeronikBalance-1.2.0-win-x64.msi`.
 3. Sigue el asistente de instalación (no necesitas permisos de administrador).
 4. Al abrirla por primera vez, escribe en **Configuración → Servidor** los datos de tu base PostgreSQL y la ruta de la carpeta de respaldos con su usuario y contraseña.
 5. Si vienes de la versión 1.0.0, importa tu archivo anterior antes de empezar a capturar.

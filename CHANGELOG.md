@@ -9,6 +9,64 @@ y el versionado [SemVer](https://semver.org/lang/es/).
 
 ---
 
+## [1.2.0] — 14/12/2026
+
+Refresco de interfaz y comportamiento, sin cambios en las reglas de dinero: el
+beneficio real, la caja y las anulaciones se calculan como en la 1.1.0. Verific
+ado con suite completa **1058/1058 en verde** y auditoría de QA aprobada.
+
+### Agregado
+
+- **Tema claro, oscuro y automático** con cambio en caliente y persistencia en
+  `settings.json` (clave `theme`, formato 3): en Configuración → General, con
+  seguimiento al tema de Windows en modo automático.
+- **Gavetas laterales** en lugar de ventanas modales para capturar, ver detalle y
+  editar (13 formularios); se cierran con botón, con Escape o al cambiar de
+  sección, con aviso visible y sin guardar a medias.
+- **Cabecera única por ficha** con icono, título, descripción y hasta 3 acciones
+  (la principal siempre a la derecha); estado vacío único en todas las vistas.
+- **Mínimo propio en el producto** desde su formulario (hereda el global o fija el
+  propio; editar sin tocarlo lo conserva), con mensaje de validación literal.
+- **Líneas libres de compra** (migración única `V1_2_LineasLibresCompra`): alta
+  opcional en catálogo por línea ("Dar de alta en catálogo"); al anular, el ítem
+  mantiene su último precio sellado y solo una compra nueva lo reemplaza.
+- **Costo informativo sellado al dar de alta** desde la compra (material y
+  reventa ×2 con entrada de stock); el cotizador marca "sin costo de referencia"
+  en insumos sin historia en lugar de $0.00.
+- **Arranque con precarga del panel** (splash "Cargando tus datos…") con
+  reintento, solo lectura o salida si el servidor no responde; sin ceros falsos.
+- **Vender en dos columnas** con buscador al foco, filtros por naturaleza, "Lo más
+  vendido" (máx. 5 por unidades del mes) y ticket fijo con total visible.
+- **Sección Movimientos** (antes Finanzas) con fichas Caja y Gastos, franja de
+  estado y filtros; botones deshabilitados con motivo en tooltip.
+- **Renombre de producto:** la sección "Finanzas" pasa a llamarse "Movimientos"
+  en menú y encabezados (el ruteo interno `finanzas` no cambia).
+
+### Cambiado
+
+- Splash, barra de estado, ficha Acerca de, asistente, CLI e importador muestran
+  la **versión 1.2.0** (tres puntos alineados: `AppInfo`, csproj y wixproj).
+- La venta rápida (`veronik sale quick` y su ventana) **desaparece** de UI y CLI;
+  todo cobro pasa por el ticket (`sale add --product …` como sustituto).
+- Compra de material y de producto por servicio transaccional nuevo (todo o nada)
+  con validación previa y precios en vivo en la línea libre.
+- La tarjeta de carpeta de respaldos vive en su ficha Respaldos (solo lectura,
+  con "Probar carpeta"); la ficha Servidor se mantiene como ficha.
+- Iconos de acciones con icono + texto y glifo conservado en el botón que queda.
+
+### Corregido
+
+- Botón "Registrar gasto" restaurado en la ficha Gastos (regresión de la
+  cabecera única corregida).
+- "Registrar movimiento" ya no nace deshabilitado al primer arranque: el candado
+  por saldo inicial se re-evalúa al terminar la carga (RF-60 intacto).
+- Botones duplicados eliminados en Insumos, Productos, Vender, Cotizador,
+  Préstamos (fuera de las fichas) e Inventario (solo cabecera superior).
+- Acciones de cabecera en fila horizontal con la primaria al extremo derecho.
+- Barra de estado con espacio entre "último respaldo" y la versión.
+
+---
+
 ## [1.1.0] — 09/12/2026
 
 La aplicación deja de guardar en un archivo local y pasa a trabajar contra una base
